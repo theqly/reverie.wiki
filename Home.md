@@ -1,6 +1,7 @@
 # **Welcome to the reverie wiki!**
 1. [What is reverie?](https://github.com/theqly/reverie/wiki#what-is-reverie)
 2. [Technology stack](https://github.com/theqly/reverie/wiki#technology-stack)
+2. [Use cases](https://github.com/theqly/reverie/wiki#use-cases)
 
 ## **What is reverie?**
 **Reverie** — это социальная и визуальная платформа для создания, поиска и сохранения идей, связанных с локациями на карте.
